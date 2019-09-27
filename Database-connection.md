@@ -2,14 +2,14 @@
 ## Connecto to database
 
 
-In Lisa default database type is MySQL. You can change default type in [http://code.google.com/p/lisaframework/source/browse/tags/lisaframework_v0.2.0/config/Config.ini Config.ini]. To get default database connection you can use [http://code.google.com/p/lisaframework/source/browse/tags/lisaframework_v0.2.0/system/libraries/Database/ConnectionFactory.php ConnectionFactory], but you can initialize other connections with [http://code.google.com/p/lisaframework/source/browse/tags/lisaframework_v0.2.0/system/libraries/Database/MySQL/DatabaseConnection.php DatabaseConnection] class.
+In Lisa default database type is MySQL. You can change default type in `config/Config.ini`. To get default database connection you can use `system/libraries/Database/ConnectionFactory.php`, but you can initialize other connections with `system/libraries/Database/MySQL/DatabaseConnection.php` class.
 ```
 $connection = \Core\Database\ConnectionFactory::getDefaultConnection();
 //or
 $connection = \Core\Database\MySQL\DatabaseConnection::getConnection();
 ```
 
-DatabaseConnection returns with default connectin in [http://code.google.com/p/lisaframework/source/browse/tags/lisaframework_v0.2.0/config/MySQL.ini MySQL.ini], if you want to use another connection add it to the ini file like the default, add parameter to getConnection method.
+DatabaseConnection returns with default connectin in `config/MySQL.ini`, if you want to use another connection add it to the ini file like the default, add parameter to getConnection method.
 ```
 $connection = \Core\Database\MySQL\DatabaseConnection::getConnection("other_connection");
 ```
