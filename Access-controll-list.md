@@ -2,7 +2,7 @@
 ## Access Control List
 
 
-In access control you can create groups and accounts, and add accounts to groups, or groups to other groups easily. The main class for the library is the [http://code.google.com/p/lisaframework/source/browse/tags/lisaframework_v0.2.0/libraries/Util/ACL/ACL.php ACL].
+In access control you can create groups and accounts, and add accounts to groups, or groups to other groups easily. The main class for the library is the `libraries/Util/ACL/ACL.php`.
 
 ACL library functions:
   * createGroup($group) create a group if not exists in library
