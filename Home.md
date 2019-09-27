@@ -6,7 +6,7 @@ This tutorial show you, how to create a simple page in framework with model view
 
 ## Register new url
 
-First step after installation is register new url in [http://code.google.com/p/lisaframework/source/browse/tags/lisaframework_v0.2.0/config/urls.cfg urls.cfg] file, witch is in the [http://code.google.com/p/lisaframework/source/browse/tags/lisaframework_v0.2.0/config/ config] directory. The new enrty need looks like this:
+First step after installation is register new url in `config/urls.cfg` file, witch is in the `config` directory. The new enrty need looks like this:
 
 ```
 '/helloworld' => array('controller' => 'HelloWorldController','function' => 'showPage'),
@@ -32,7 +32,7 @@ and you can get this variables from $_GET["foo"].
 
 ## Create controller
 
-After you register new url, you need to create the HelloWorldController.php in [http://code.google.com/p/lisaframework/source/browse/tags/lisaframework_v0.2.0/#lisaframework_v0.2.0/libraries/Controller libraries/Controller] directory. The HelloWorldController must extends \Core\Controller\Controller, because basic functionality is implemented in Controller class. You can find [http://code.google.com/p/lisaframework/source/browse/tags/lisaframework_v0.2.0/system/libraries/Controller/Controller.php Controller.php] class in [http://code.google.com/p/lisaframework/source/browse/tags/lisaframework_v0.2.0/system/libraries/Controller libraries/Controller] directory. HelloWorldController looks like this:
+After you register new url, you need to create the HelloWorldController.php in `libraries/Controller` directory. The HelloWorldController must extends \Core\Controller\Controller, because basic functionality is implemented in Controller class. You can find `system/libraries/Controller/Controller.php` class in `system/libraries/Controller` directory. HelloWorldController looks like this:
 
 ```
 namespace Controller;
@@ -49,7 +49,7 @@ class HelloWorldController extends \Core\Controller\Controller {
 ```
 
 
-Maybe it is useful if you see [http://code.google.com/p/lisaframework/source/browse/tags/lisaframework_v0.2.0/system/libraries/View/AView.php system/libraries/View/AView] class, to understand View funcionality. You can find [http://code.google.com/p/lisaframework/source/browse/tags/lisaframework_v0.2.0/webroot/templates/layouts/default.html default.html] layout in [http://code.google.com/p/lisaframework/source/browse/tags/lisaframework_v0.2.0/webroot/templates/layouts webroot/templates/layouts webroot/templates/layouts] directory. If you need to use models in LISA, see [http://code.google.com/p/lisaframework/wiki/ModelInLISA Model in LISA]. In this framework there is no rule to name your controllers, models, and templates for view, you need to set these yourself like:
+Maybe it is useful if you see `system/libraries/View/AView.php` class, to understand View funcionality. You can find `webroot/templates/layouts/default.html` layout in `webroot/templates/layouts webroot/templates/layouts` directory. If you need to use models in LISA, see `ModelInLISA Model in LISA`. In this framework there is no rule to name your controllers, models, and templates for view, you need to set these yourself like:
 ```
 'controller' => 'HelloWorldController' //in urls.cfg
 $this->_view->setTemplate("helloworld.html"); //in controller
@@ -59,7 +59,7 @@ $model = \Core\Model\Model::init("table_name"); //in controller
 
 ## Create template
 
-Final step is to create helloworld.html template in [http://code.google.com/p/lisaframework/source/browse/tags/lisaframework_v0.2.0/webroot/templates webroot/templates] directory. The content of the template is this:
+Final step is to create helloworld.html template in `webroot/templates` directory. The content of the template is this:
 
 ```
 {$helloWorld}
